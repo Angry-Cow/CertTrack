@@ -61,9 +61,9 @@ function Navbar({ mobileMenuOpen, setMobileMenuOpen }: { mobileMenuOpen: boolean
 
           <div className="hidden md:flex items-center gap-3">
             {user ? (
-              <a href={`/${tenant?.slug ?? ''}/admin`} className="btn-primary text-sm">
+              <Link To={`/${tenant?.slug ?? ''}/admin`} className="btn-primary text-sm">
                 My Dashboard <ArrowRight className="w-4 h-4" />
-              </a>
+              </Link>
             ) : (
               <>
                 <Link to="/signin" className="nav-link text-sm">Sign In</Link>
